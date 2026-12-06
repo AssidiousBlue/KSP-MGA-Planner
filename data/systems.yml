@@ -24,6 +24,9 @@
 - name: OPM + Minor Planets Expansion
   folderName: mpe-opm
 
+- name: Sol / RSS Reborn (J2000 stellar epoch)
+  folderName: sol-J2000
+
 # Template:
 # - name: New Solar System
 #   folderName: new-solar-system
