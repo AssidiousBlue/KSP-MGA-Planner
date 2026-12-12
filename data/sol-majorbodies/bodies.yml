@@ -1,5 +1,5 @@
 # KSP major bodies physical and orbital data converted from Sol Kopernicus configs
-# This streamlined profile omits moons below 5.0e+21 kg except Charon.
+# This streamlined profile omits minor bodies (asteroids) and moons below 5.0e+21 kg except Charon.
 # Units follow data/stock2/bodies.yml.
 
 - !!map
