@@ -1,5 +1,5 @@
 # KSP major bodies physical and orbital data converted from Sol Kopernicus configs
-# This streamlined profile omits asteroids and minor satellites.
+# This streamlined profile omits moons below 5.0e+21 kg except Charon.
 # Units follow data/stock2/bodies.yml.
 
 - !!map
@@ -216,96 +216,6 @@
 
 - !!map
   id:                 12
-  name:               Mimas
-  radius:             198200
-  mass:               37509911151731270000
-  stdGravParam:       2503524000
-  soi:                249676.7324205728
-  orbit:
-    semiMajorAxis:    186018456.13635162
-    eccentricity:     0.019680091824605506
-    inclination:      1.578685123045898
-    argOfPeriapsis:   182.5226396060415
-    ascNodeLongitude: 170.7176926755954
-  meanAnomaly0:       4.707981914682048
-  epoch:              0
-  orbiting:           11
-  color:              0xe6e8e9
-
-- !!map
-  id:                 13
-  name:               Enceladus
-  radius:             248600
-  mass:               108048097415848870000
-  stdGravParam:       7211454165.826
-  soi:                488581.8441271042
-  orbit:
-    semiMajorAxis:    238411309.22430965
-    eccentricity:     0.004869929354034073
-    inclination:      0.00884468133261446
-    argOfPeriapsis:   205.5754198966011
-    ascNodeLongitude: 169.5284968946284
-  meanAnomaly0:       0.21848874121168732
-  epoch:              0
-  orbiting:           11
-  color:              0x114118113
-
-- !!map
-  id:                 14
-  name:               Tethys
-  radius:             526300
-  mass:               617459176638898600000
-  stdGravParam:       41211077826.41
-  soi:                1213927.7642222266
-  orbit:
-    semiMajorAxis:    294975484.06244653
-    eccentricity:     0.0010295590351270657
-    inclination:      1.0920148495065893
-    argOfPeriapsis:   300.0850340880855
-    ascNodeLongitude: 170.3224530696568
-  meanAnomaly0:       6.173657284350473
-  epoch:              0
-  orbiting:           11
-  color:              0xfbf7f7
-
-- !!map
-  id:                 15
-  name:               Dione
-  radius:             561303
-  mass:               1.0954911599316785e+21
-  stdGravParam:       73116366487.32
-  soi:                1954776.5992016478
-  orbit:
-    semiMajorAxis:    377650408.0482569
-    eccentricity:     0.002244359643002204
-    inclination:      0.028389111120661555
-    argOfPeriapsis:   95.49704647383243
-    ascNodeLongitude: 169.4966378848193
-  meanAnomaly0:       5.149793328731027
-  epoch:              0
-  orbiting:           11
-  color:              0xdfe0dd
-
-- !!map
-  id:                 16
-  name:               Rhea
-  radius:             761173.545837
-  mass:               2.306496027351183e+21
-  stdGravParam:       153942464353.5
-  soi:                3675761.312178757
-  orbit:
-    semiMajorAxis:    527233012.83563113
-    eccentricity:     0.0010287704879139096
-    inclination:      0.32445080763186596
-    argOfPeriapsis:   118.2978276700037
-    ascNodeLongitude: 170.2248938761065
-  meanAnomaly0:       5.597085354885747
-  epoch:              0
-  orbiting:           11
-  color:              0xf4f2f0
-
-- !!map
-  id:                 17
   name:               Titan
   radius:             2573300
   atmosphereAlt:      600000.0
@@ -324,25 +234,7 @@
   color:              0x8f7d60
 
 - !!map
-  id:                 18
-  name:               Iapetus
-  radius:             702000
-  mass:               1.8056139026309878e+21
-  stdGravParam:       120512088703.3
-  soi:                22515093.330893304
-  orbit:
-    semiMajorAxis:    3561723267.4616966
-    eccentricity:     0.028359255488871523
-    inclination:      15.099547032268012
-    argOfPeriapsis:   221.4734471034741
-    ascNodeLongitude: 141.4815557207515
-  meanAnomaly0:       6.220288992592504
-  epoch:              0
-  orbiting:           11
-  color:              0xafb4b1
-
-- !!map
-  id:                 19
+  id:                 13
   name:               Uranus
   radius:             24702000
   atmosphereAlt:      1400000.0
@@ -361,97 +253,7 @@
   color:              0xa2c2c2
 
 - !!map
-  id:                 20
-  name:               Miranda
-  radius:             230685.342015
-  mass:               64718650633506140000
-  stdGravParam:       4319516899.2321
-  soi:                459731.9707417089
-  orbit:
-    semiMajorAxis:    129873508.3244245
-    eccentricity:     0.0013650043100019184
-    inclination:      -175.5724189434523
-    argOfPeriapsis:   343.4319229683467
-    ascNodeLongitude: 168.240023561441
-  meanAnomaly0:       5.827453791898197
-  epoch:              0
-  orbiting:           19
-  color:              0xb5b6b8
-
-- !!map
-  id:                 21
-  name:               Ariel
-  radius:             572205.148009
-  mass:               1.2505198195721615e+21
-  stdGravParam:       83463444317.70477
-  soi:                2209626.798816212
-  orbit:
-    semiMajorAxis:    190945902.88248107
-    eccentricity:     0.001979738824610015
-    inclination:      179.96973362762444
-    argOfPeriapsis:   162.3780194625668
-    ascNodeLongitude: 167.6340195334174
-  meanAnomaly0:       6.187906396943225
-  epoch:              0
-  orbiting:           19
-  color:              0xbcbdbd
-
-- !!map
-  id:                 22
-  name:               Umbriel
-  radius:             576600
-  mass:               1.274940906835082e+21
-  stdGravParam:       85093380944.89388
-  soi:                3102044.829646906
-  orbit:
-    semiMajorAxis:    265998810.70105353
-    eccentricity:     0.003941921441915416
-    inclination:      179.9151754376659
-    argOfPeriapsis:   215.5485191755926
-    ascNodeLongitude: 167.584794914064
-  meanAnomaly0:       2.3553294336111894
-  epoch:              0
-  orbiting:           19
-  color:              0x898889
-
-- !!map
-  id:                 23
-  name:               Titania
-  radius:             774700
-  mass:               3.4002622053867046e+21
-  stdGravParam:       226943700374.1248
-  soi:                7532870.4614420915
-  orbit:
-    semiMajorAxis:    436297960.9446413
-    eccentricity:     0.0019963630761945335
-    inclination:      179.86031673340048
-    argOfPeriapsis:   197.8833239402043
-    ascNodeLongitude: 167.6893503124839
-  meanAnomaly0:       2.647457032611556
-  epoch:              0
-  orbiting:           19
-  color:              0x9f9d9a
-
-- !!map
-  id:                 24
-  name:               Oberon
-  radius:             756900
-  mass:               3.0763290570331317e+21
-  stdGravParam:       205323430253.5623
-  soi:                9679191.39637408
-  orbit:
-    semiMajorAxis:    583517130.1910931
-    eccentricity:     0.0011316902425716753
-    inclination:      179.85243405934912
-    argOfPeriapsis:   168.9283710444028
-    ascNodeLongitude: 167.7352287270116
-  meanAnomaly0:       0.8502392496281104
-  epoch:              0
-  orbiting:           19
-  color:              0x989693
-
-- !!map
-  id:                 25
+  id:                 14
   name:               Neptune
   radius:             24085000
   atmosphereAlt:      1250000.0
@@ -470,7 +272,7 @@
   color:              0x90b7c4
 
 - !!map
-  id:                 26
+  id:                 15
   name:               Triton
   radius:             1353400
   atmosphereAlt:      110000.0
@@ -485,11 +287,11 @@
     ascNodeLongitude: 203.4398801687097
   meanAnomaly0:       0.2711761358818139
   epoch:              0
-  orbiting:           25
+  orbiting:           14
   color:              0xedebe5
 
 - !!map
-  id:                 27
+  id:                 16
   name:               Pluto
   radius:             1187000
   atmosphereAlt:      110000.0
@@ -508,7 +310,7 @@
   color:              0xc9baa2
 
 - !!map
-  id:                 28
+  id:                 17
   name:               Charon
   radius:             603500
   mass:               1.586383423882476e+21
@@ -522,5 +324,5 @@
     ascNodeLongitude: 227.3887806942766
   meanAnomaly0:       2.0978140503842084
   epoch:              0
-  orbiting:           27
+  orbiting:           16
   color:              0xababac
