@@ -1,4 +1,3 @@
-# Initial Commit with Configuration copied from KSRSS?RSS
 # Configuration file for the application
 
 rendering:
@@ -20,20 +19,18 @@ orbit:
   planetSampPoints:   10000         # sample points for planets' orbits
   orbitLineWidth:     1.5           # width of the rendered orbit lines
   arcLineWidth:       2.25          # width of the rendered trajectory arc lines
-  epochOffset:        30753558279.1 # offset for bodies' epochs (reference for epoch 0), in seconds
+  epochOffset:        -631152000    # offset for bodies' epochs (reference for epoch 0), in seconds
 
 camera:
-  startDist:          100           # distance from sun of start
-  maxDist:            1500          # maximum distance that can be zoomed out
+  startDist:          1000          # distance from sun of start
+  maxDist:            10000         # maximum distance that can be zoomed out
   minDistRadii:       1.5           # minimum distance to a body, in radii of the focused body
   dampingFactor:      0.5           # camera motion damping
   rotateSpeed:        0.5           # camera rotation speed
 
 time:
-  type:               real          # type of the time system: either base, real or kronometer (From RSS)
-  solarDayLength:     43200         # number of seconds in a solar day (From KRSS)
-  orbitalPeriod:      15779159.783  # number of seconds in a year (From KRSS)
-  initialDate:        30769329600   # 1951/01/01 (From KRSS)
+  type:               real          # type of the time system: either base or real
+  initialDate:        0             # the initial date, in seconds, from January 1st 1970 (real only)
 
 flybySequence:
   radiusSamples:      10            # number of samples radius samples to test when evaluating a sequence feasability
@@ -55,14 +52,14 @@ trajectorySearch:
   dsmOffsetMin:       0.01          # the minimum offset of a DSM on an interplanetary leg
   dsmOffsetMax:       0.99          # the maximum offset of a DSM
   minLegDuration:     21600         # the minimum duration of a leg (s)
-  fbRadiusMaxScale:   20             # the maximum periapsis height of a flyby orbit, in terms of times radius of the body (From RSS)
+  fbRadiusMaxScale:   20            # the maximum periapsis height of a flyby orbit, in terms of times radius of the body
   popSizeDimScale:    750           # the population size is equal to this value times the dimension of the search space (number of compnents agent vector)
   maxGenerations:     300           # Maximum number of evolution iterations
 
 editor:
-  defaultOrigin:      3             # default origin body on start (index of Kerbin in the selector)
-  defaultDest:        2             # default destination body on start (index of Moho in the selector)
-  defaultAltitude:    200           # default altitude from the default body (in km above surface)
+  defaultOrigin:      2             # default origin body on start (index of Kerbin in the selector)
+  defaultDest:        0             # default destination body on start (index of Moho in the selector)
+  defaultAltitude:    300           # default altitude from the default body (in km above surface)
   defaultMaxDuration: 500           # default duration limit for a trajectory (in number of days)
 
 workers:
